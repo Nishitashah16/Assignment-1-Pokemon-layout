@@ -1,0 +1,145 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+} 
+
+html,body{
+    height:100%;
+    width:100%;
+}
+
+@font-face {
+    font-family: light;
+    src: url(./Poppins-Light.ttf);
+}
+
+@font-face {
+    font-family: poppi;
+    src: url(./Poppins-Bold.ttf);
+}
+
+@font-face {
+    font-family: poppins;
+    src: url(./Poppins-SemiBold.ttf);
+}
+
+main{
+    height:100%;
+    width:100%;
+    background-color:white;
+    padding:20px;
+}
+
+section{
+    height:100%;
+    width:100%;
+    background-color: white;
+    position:relative;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#box1{
+    height:100%;
+    width:60%;
+    background-color: #F7C600;
+    position: relative;
+    padding: 150px 20px 30px 50px;
+}
+
+#box2{
+    height:100%;
+    width:40%;
+    background-color: #F8EFD0;
+    position:absolute;
+    top:0;
+    left:60%;
+    z-index:1;
+}
+
+
+
+h5{
+    font-family:poppins,sans-serif;
+    font-weight: 100;
+    letter-spacing: 4px;
+}
+
+h1{
+    font-family: poppi,sans-serif;
+    font-weight: 600;
+    font-size: 100px;
+}
+
+p{
+    font-family: light,sans-serif;
+    font-weight: 100;
+}
+
+#box2 img{
+    position:absolute;
+    right:45px;
+    top:40px;
+}
+
+#pikachu img{
+    position: absolute;
+    top:50px;
+    left:650px;
+    height:600px;
+    z-index:2;
+}
+
+.pokeball{
+    position: absolute;
+    bottom: -110px;
+    left:5px;
+    opacity: 0.12;
+}
+
+.logo{
+    position: absolute;
+    height:80px;
+    top:10px;
+    left:20px;
+}
+
+.dot{
+    height:10px;
+    width:10px;
+    background-color: black;
+    border-radius: 50%;
+    position:absolute;
+    right:50px;
+    top:250px;
+}
+
+#d2{
+    background-color: #F7C600;
+    position: absolute;
+    top:270px;
+}
+
+#d3{
+    background-color: #F7C600;
+    position: absolute;
+    top:290px;
+}
+
+#d4{
+    background-color: #F7C600;
+    position: absolute;
+    top:310px;
+}
+
+#d5{
+    background-color: #F7C600;
+    position: absolute;
+    top:330px;
+}
+
+
+
+
+
